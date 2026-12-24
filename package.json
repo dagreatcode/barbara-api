@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/dagreatcode/barbara-api#readme",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "express-handlebars": "^5.2.0",
     "moment": "^2.29.1",
     "mysql": "^2.18.1",
